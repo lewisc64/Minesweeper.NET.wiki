@@ -1,1 +1,3 @@
-Welcome to the Minesweeper.NET wiki!
+#Minesweeper.NET Wiki
+###Quick Links
+ - [[Controls|Controls]]
