@@ -7,6 +7,6 @@
 
 #Temporary Controls
 These controls are subject to change and are only included for testing.
-They will most likely be remove upon 1.0.0 release.
+They will most likely be removed upon 1.0.0 release.
  - "C" to dig all the cells on the board
  - "S" to enable solver AI
