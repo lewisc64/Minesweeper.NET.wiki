@@ -1,4 +1,3 @@
-#Controls
  - Right click to flag
  - Right click to chord (Dig a 3x3 around a number)
  - Left click to dig
